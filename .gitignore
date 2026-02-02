@@ -1,5 +1,75 @@
-# Ignore Gradle project-specific cache directory
-.gradle
+# ...existing code...
+# Gradle
+.gradle/
+build/
+**/build/
 
-# Ignore Gradle build output directory
-build
+# IDE / editor files
+.idea/
+*.iml
+*.iws
+.vscode/
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Java/Maven/Gradle artifacts
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Test reports / results / coverage
+test-results/
+build/test-results/
+reports/
+coverage/
+jacoco.exec
+cucumber-reports/
+target/cucumber-reports/
+html-report/
+screenshots/
+screenshots/**/*.png
+
+# WebDriver binaries / driver folders
+drivers/
+webdrivers/
+webdriver/
+**/chromedriver*
+**/geckodriver*
+**/msedgedriver*
+**/IEDriverServer*
+
+# Logs and temp
+*.log
+logs/
+tmp/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.local
+secrets.properties
+credentials.properties
+local.properties
+
+# Gradle wrapper / caches
+.gradle/
+gradle-wrapper.jar
+.gradle-cache/
+
+# Misc
+*.zip
+*.tar.gz
+*.bak
+.idea_modules/
+npm-debug.log
+yarn-error.log
